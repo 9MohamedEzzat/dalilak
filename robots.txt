@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://9mohamedezzat.github.io/dalilak/sitemap.xml
